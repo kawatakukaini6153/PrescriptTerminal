@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #101010;
+    color: #d8d0bd;
+    font-family: "Yu Gothic", sans-serif;
+}
+
+#terminal {
+    width: 700px;
+    max-width: 95%;
+    padding: 40px;
+
+    background-color: #1b1b1b;
+    border: 1px solid #807762;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 32px;
+    letter-spacing: 6px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #807762;
+    margin-bottom: 35px;
+}
+
+#role-selection {
+    margin-bottom: 20px;
+}
+
+select {
+    background-color: #101010;
+    color: #d8d0bd;
+    border: 1px solid #807762;
+    padding: 8px 20px;
+    margin-left: 10px;
+}
+
+#display {
+    min-height: 200px;
+    padding: 25px;
+    margin-bottom: 25px;
+
+    background-color: #080808;
+    border: 1px solid #60594a;
+}
+
+#status {
+    margin-top: 0;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #807762;
+}
+
+#prescript {
+    font-family: "Yu Mincho", serif;
+    font-size: 24px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+#receive {
+    width: 100%;
+    padding: 15px;
+
+    background-color: #29261f;
+    color: #d8d0bd;
+    border: 1px solid #807762;
+
+    font-size: 18px;
+    letter-spacing: 4px;
+    cursor: pointer;
+}
+
+#receive:hover {
+    background-color: #403a2e;
+}
+
+#receive:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#sound-control {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+#volume {
+    accent-color: #a69b80;
+}

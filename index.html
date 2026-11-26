@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>誰かの端末機</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main id="terminal">
+
+        <h1>誰かの端末機</h1>
+        <p class="subtitle">PRESCRIPT TERMINAL</p>
+
+        <div id="role-selection">
+            <label for="role">指令対象</label>
+
+            <select id="role">
+                <option value="killer">キラー</option>
+                <option value="survivor">サバイバー</option>
+            </select>
+        </div>
+
+        <div id="display">
+            <p id="status">指令受信待機中</p>
+            <p id="prescript">――――――――</p>
+        </div>
+
+        <button id="receive">指令受信</button>
+
+        <div id="sound-control">
+            <label for="volume">音量</label>
+            <input type="range" id="volume"
+                   min="0" max="100" value="30">
+        </div>
+
+    </main>
+
+    <script type="module" src="main.js"></script>
+
+</body>
+</html>
